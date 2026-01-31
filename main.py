@@ -42,7 +42,7 @@ class HalamanMenu(tk.Canvas):
 
         # judul game
         self.create_text(600, 240, text="COWBOY\nSHOOT!", font=("Trebuchet MS", 43, "bold"), fill="black", anchor="center", justify="center")
-        self.create_text(600, 320, text="By: Apip", font=("Segoe UI Light", 20), fill="black", anchor="center", justify="center")
+        self.create_text(600, 320, text="By: Krupip", font=("Segoe UI Light", 20), fill="black", anchor="center", justify="center")
 
         # tombol play
         button_play=tk.Button(self, text="Play", width=20, height=3, command= lambda: window.htg_mndur.mulai_game())
